@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.3.1](https://github.com/gabia/podman-java-sdk/compare/v0.3.0...v0.3.1) (2026-11-30)
+
+
+### Dependencies
+
+* bump com.diffplug.spotless:com.diffplug.spotless.gradle.plugin ([#58](https://github.com/gabia/podman-java-sdk/issues/58)) ([a783b41](https://github.com/gabia/podman-java-sdk/commit/a783b41ec38d2e1f25329c94a853e548c45c5b24))
+* bump com.fasterxml.jackson.core:jackson-annotations ([#51](https://github.com/gabia/podman-java-sdk/issues/51)) ([17cc22e](https://github.com/gabia/podman-java-sdk/commit/17cc22eed7dcced1e3af8b9d9776b76249adb36f))
+* bump gradle-wrapper from 9.9.0 to 9.9.1 ([#49](https://github.com/gabia/podman-java-sdk/issues/49)) ([45765a0](https://github.com/gabia/podman-java-sdk/commit/45765a0b825b6724451a68ce7927189519a8e152))
+* bump gradle-wrapper from 9.9.1 to 9.9.2 ([#57](https://github.com/gabia/podman-java-sdk/issues/57)) ([c4344b8](https://github.com/gabia/podman-java-sdk/commit/c4344b8ae5c24fba9b6ae745de69297b14054190))
+* bump org.springframework.boot:spring-boot-dependencies ([#56](https://github.com/gabia/podman-java-sdk/issues/56)) ([1e7b75c](https://github.com/gabia/podman-java-sdk/commit/1e7b75c5e78697412df297729f3e6827896f8c3b))
+
 ## [0.3.0](https://github.com/gabia/podman-java-sdk/compare/v0.2.0...v0.3.0) (2026-11-11)
 
 
