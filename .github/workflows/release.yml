@@ -37,6 +37,7 @@ jobs:
         with:
           token: ${{ steps.app-token.outputs.token }}
           target-branch: ${{ github.ref_name }}
+          config-file: ${{ github.ref_name == 'main' && 'release-please-config.json' || 'release-please-config.patch.json' }}
 
   publish-release:
     needs: release-please
@@ -66,7 +67,12 @@ jobs:
     permissions:
       contents: write
     steps:
-      - run: gh release edit "$TAG_NAME" --repo "$GITHUB_REPOSITORY" --draft=false
+      - name: Publish release, marking it as latest only if it is the highest version
+        run: |
+          published=$(gh release list --repo "$GITHUB_REPOSITORY" --exclude-drafts --exclude-pre-releases --limit 1000 --json tagName --jq '.[].tagName')
+          highest=$(printf '%s\n' "$published" "$TAG_NAME" | sort -V | tail -n 1)
+          if [ "$highest" = "$TAG_NAME" ]; then latest=true; else latest=false; fi
+          gh release edit "$TAG_NAME" --repo "$GITHUB_REPOSITORY" --draft=false --latest="$latest"
         env:
           GH_TOKEN: ${{ github.token }}
           TAG_NAME: ${{ needs.release-please.outputs.tag_name }}
