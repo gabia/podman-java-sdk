@@ -23,4 +23,4 @@ spring-boot-dependencies = { module = "org.springframework.boot:spring-boot-depe
 
 testcontainers-bom = { module = "org.testcontainers:testcontainers-bom", version = "2.0.5" }
 
-dotenv-java = { module = "io.github.cdimascio:dotenv-java", version = "3.2.0" }
+dotenv-java = { module = "io.github.cdimascio:dotenv-java", version = "3.3.0" }
